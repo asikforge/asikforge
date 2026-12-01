@@ -77,49 +77,6 @@
 
 <br/>
 
-
-<!-- GitHub Statistics & Analysis -->
-## 📊 GITHUB STATISTICS & ANALYSIS
-
-<!-- GitHub Profile Trophy -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=asikforge&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
-</p>
-
-### 📈 GitHub Contributions
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asikforge&theme=tokyo-night&hide_border=true&area=true&color=F5A623&line=8B5CF6&point=ffffff" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asikforge&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&title_color=F5A623&icon_color=8B5CF6" height="180" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asikforge&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=F5A623" height="180" alt="Top Languages"/>
-</p>
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=asikforge&theme=tokyonight&hide_border=true&ring=F5A623&fire=8B5CF6&currStreakLabel=F5A623" width="100%" alt="GitHub Streak"/>
-</p>
-
-### 🏆 Repository Contribution Stats
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=asikforge&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" width="100%" alt="Repository Contribution Stats"/>
-</p>
-
-### 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asikforge&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
-</p>
-
-
-<br/>
-
 <!--- random quote --->
 ##  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="30"><b> RANDOM DEV QUOTE:</b>
 <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark"/>
