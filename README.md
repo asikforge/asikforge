@@ -99,8 +99,8 @@ I build full-stack applications with **MongoDB, Express, React, and Node.js** �
 <td align="center" width="150">📍<br/><b>Location</b><br/>Bangladesh</td>
 <td align="center" width="150">📞<br/><b>Phone</b><br/>01919-195893</td>
 <td align="center" width="150">📧<br/><b>Email</b><br/><a href="mailto:mdasikur5893@gmail.com">Send a mail</a></td>
-<td align="center" width="150">💼<br/><b>LinkedIn</b><br/><a href="https://www.linkedin.com/in/asik5893/">asik5893</a></td>
-<td align="center" width="150">🐙<br/><b>GitHub</b><br/><a href="https://github.com/asik247">@asik247</a></td>
+<td align="center" width="150">💼<br/><b>LinkedIn</b><br/><a href="https://www.linkedin.com/in/asikforge/">asikforge</a></td>
+<td align="center" width="150">🐙<br/><b>GitHub</b><br/><a href="https://github.com/asikforge">@asikforge</a></td>
 <td align="center" width="150">▶️<br/><b>YouTube</b><br/><a href="https://www.youtube.com/@mdasikdev">@mdasikdev</a></td>
 </tr>
 </table>
