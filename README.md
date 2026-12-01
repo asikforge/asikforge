@@ -17,7 +17,7 @@
 <!--- about --->
 - 👋 Hi, I’m **[@asikforge](https://github.com/asikforge)**
 - 🖥️ I’m currently working on **TypeScript, Next.js and React** for frontend development.
-- 🗄️ Using **Node.js, Express.js, NestJS, PostgreSQL, Drizzle ORM, Redis and MongoDB** for the backend.
+- 🗄️ Using **Node.js, Express.js, NestJS, PostgreSQL, Drizzle ORM, Redis and PostgreSQL** for the backend.
 - 🤖 I build **AI products**: **LLM, RAG, Multi-Agent Systems, LangChain, Tool Calling, AI Guardrails and Vector Databases**.
 - 🚀 I deploy with **Docker, NGINX, GitHub Actions CI/CD, AWS and VPS**.
 - 🏗️ I care about **System Design, Multi-tenant Architecture, Scalability and SaaS Product Development**.
@@ -77,18 +77,46 @@
 
 <br/>
 
-<!--- statistics --->
-## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
 
-### GitHub Contributions:
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=asikforge&theme=tokyo-night&hide_border=true&area=true&color=F5A623&line=8B5CF6&point=ffffff)
+<!-- GitHub Statistics & Analysis -->
+## 📊 GITHUB STATISTICS & ANALYSIS
 
-### GitHub Statistics:
-| <a><img align="center" src="https://github-readme-stats.vercel.app/api?username=asikforge&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&title_color=F5A623&icon_color=8B5CF6" /></a> | <a><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asikforge&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=F5A623" /></a> |
-| ------------- | ------------- |
+<!-- GitHub Profile Trophy -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=asikforge&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+</p>
 
-### Streak:
-<a><img align="center" src="https://streak-stats.demolab.com/?user=asikforge&theme=tokyonight&hide_border=true&ring=F5A623&fire=8B5CF6&currStreakLabel=F5A623" /></a>
+### 📈 GitHub Contributions
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asikforge&theme=tokyo-night&hide_border=true&area=true&color=F5A623&line=8B5CF6&point=ffffff" width="100%" alt="Contribution Activity Graph"/>
+</p>
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=asikforge&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&title_color=F5A623&icon_color=8B5CF6" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asikforge&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=F5A623" height="180" alt="Top Languages"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=asikforge&theme=tokyonight&hide_border=true&ring=F5A623&fire=8B5CF6&currStreakLabel=F5A623" width="100%" alt="GitHub Streak"/>
+</p>
+
+### 🏆 Repository Contribution Stats
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=asikforge&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" width="100%" alt="Repository Contribution Stats"/>
+</p>
+
+### 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=asikforge&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
+</p>
+
 
 <br/>
 
