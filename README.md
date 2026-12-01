@@ -1,114 +1,95 @@
 <div align="center">
 
-<img src="./banner_md_asik.jpg" alt="Md. Asik — GitHub Cover" width="100%" />
+<img src="./banner_md_asik.jpg" alt="Md. Asik — Full-Stack Engineer" width="100%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5A623,50:8B5CF6,100:1a1b26&height=110&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:8B5CF6&height=6&section=header" width="100%" alt=""/>
 
-<div align="center">
+```ts
+const asik: Developer = {
+  role: "Full-Stack Engineer",
+  focus: ["Scalable SaaS", "AI-first products", "Idea → Production"],
+  stack: ["TypeScript", "Next.js", "NestJS", "PostgreSQL", "Docker", "AWS"],
+  ai: ["LLM", "RAG", "Multi-Agent Systems", "Tool Calling", "Guardrails"],
+  location: "Bangladesh (UTC+6)",
+  status: "Open to internships, remote roles & freelance",
+};
+```
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=F5A623&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Md.+Asik+%F0%9F%91%8B;Full-Stack+MERN+Developer;React+%2B+Node.js+%2B+MongoDB+%3D+%E2%9D%A4%EF%B8%8F;Crafting+scalable+apps+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;Currently+open+to+internships+%F0%9F%9A%80" alt="Typing SVG" />
+## How I ship a product
 
-<br/><br/>
+```mermaid
+flowchart LR
+    A[Idea] --> B[System Design<br/>Multi-tenant · Scalable]
+    B --> C[Next.js + TypeScript<br/>Frontend]
+    B --> D[NestJS / Node.js<br/>API · Auth & RBAC]
+    D --> E[(PostgreSQL<br/>Drizzle ORM)]
+    D --> F[(Redis<br/>Cache · Queues)]
+    D --> G[LLM Layer<br/>RAG · Agents · Guardrails]
+    G --> H[(Vector DB<br/>Embeddings)]
+    C --> I[Docker · NGINX<br/>GitHub Actions CI/CD]
+    D --> I
+    I --> J[AWS / VPS<br/>Production]
+```
 
-<a href="https://www.linkedin.com/in/asik5893/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://my-protfolio-black-xi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:mdasikur5893@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.youtube.com/@mdasikdev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=asik247&color=f5a623&style=for-the-badge&label=VISITORS" />
-
-</div>
-
-<br/>
-
-<table align="center">
-<tr>
-<td align="center">📍<br/><b>Bangladesh</b></td>
-<td align="center">📦<br/><b>134 Repos</b></td>
-<td align="center">🟢<br/><b>Open to Internships</b></td>
-<td align="center">🕒<br/><b>UTC +06:00</b></td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/gray%20line.gif" width="100%">
-
-## 🧑‍💻 &nbsp;About Me
-
-> Passionate **MERN Stack Developer** who loves turning ideas into fast, scalable, and beautiful web apps.
-
-I build full-stack applications with **MongoDB, Express, React, and Node.js** — secured with **JWT** and supercharged with **Firebase**. I care about clean, maintainable code and smooth user experiences, and I'm currently sharpening my craft full-time while looking for my first internship.
-
-<table>
-<tr><td>
-
-🔭 &nbsp;Currently working on **remote projects**
-🌱 &nbsp;Deep-diving into the **MERN stack**, full-time
-🎯 &nbsp;Actively looking for an **internship opportunity**
-💬 &nbsp;Ask me about **React · Node.js · MongoDB · JWT**
-⚡ &nbsp;Fun fact: I debug with `console.log` and I'm proud of it
-
-</td></tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/gray%20line.gif" width="100%">
-
-## 🛠️ &nbsp;Tech Arsenal
-
-<div align="center">
-
-**Frontend**
-
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react" />
-
-<br/><br/>
-
-**Backend**
-
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-
-<br/><br/>
-
-**Auth & Tooling**
-
-<br/>
-<img src="https://skillicons.dev/icons?i=firebase,git,github,postman,vscode" />
-
-</div>
-
-<br/><br/>
-
-<div align="center">
-
-<img src="./skills.svg" alt="Top Skills" width="500"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/gray%20line.gif" width="100%">
-
-
-
-## 📞 &nbsp;Let's Build Something Together
-
-<div align="center">
+## Stack
 
 <table>
 <tr>
-<td align="center" width="150">📍<br/><b>Location</b><br/>Bangladesh</td>
-<td align="center" width="150">📞<br/><b>Phone</b><br/>01919-195893</td>
-<td align="center" width="150">📧<br/><b>Email</b><br/><a href="mailto:mdasikur5893@gmail.com">Send a mail</a></td>
-<td align="center" width="150">💼<br/><b>LinkedIn</b><br/><a href="https://www.linkedin.com/in/asikforge/">asikforge</a></td>
-<td align="center" width="150">🐙<br/><b>GitHub</b><br/><a href="https://github.com/asikforge">@asikforge</a></td>
-<td align="center" width="150">▶️<br/><b>YouTube</b><br/><a href="https://www.youtube.com/@mdasikdev">@mdasikdev</a></td>
+<td><b>Core</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts,nextjs,nodejs,nestjs,express,react&perline=6" /></td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,redis,drizzle,mongodb,firebase&perline=5" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap&perline=5" /></td>
+</tr>
+<tr>
+<td><b>Infra</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,nginx,aws,githubactions,linux&perline=5" /></td>
+</tr>
+<tr>
+<td><b>AI</b></td>
+<td>
+<img src="https://img.shields.io/badge/LLM-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-F5A623?style=flat-square" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Multi--Agent-0A66C2?style=flat-square" />
+<img src="https://img.shields.io/badge/Tool_Calling-2EA043?style=flat-square" />
+<img src="https://img.shields.io/badge/Guardrails-444?style=flat-square" />
+<img src="https://img.shields.io/badge/Embeddings-6E40C9?style=flat-square" />
+<img src="https://img.shields.io/badge/Vector_DB-0F766E?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode&perline=4" /></td>
 </tr>
 </table>
 
-<br/>
+## Engineering principles
 
-### 💡 &nbsp;"Code is like humor. When you have to explain it, it's bad." — Cory House
+- **Design before code.** Database design, multi-tenancy and scalability come first.
+- **Secure by default.** Auth, RBAC and validation are built in from day one.
+- **AI with guardrails.** LLM features are evaluated, constrained and production-ready.
+- **Ship it properly.** Containerized, tested and deployed through CI/CD.
 
-</div>
+## Stats
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:8B5CF6,100:F5A623&height=100&section=footer" width="100%"/>
+<p>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=asikforge&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=F5A623&icon_color=8B5CF6" />
+<img height="160" src="https://streak-stats.demolab.com/?user=asikforge&theme=tokyonight&hide_border=true&background=0d1117&ring=F5A623&fire=8B5CF6&currStreakLabel=F5A623" />
+</p>
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asikforge/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white)](https://my-protfolio-black-xi.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mdasikur5893@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@mdasikdev)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:0d1117&height=60&section=footer" width="100%"/>
