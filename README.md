@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./myCoise.png" alt="Md. Asik — GitHub Cover" width="100%" />
+<img src="./banner_md_asik.jpg" alt="Md. Asik — GitHub Cover" width="100%" />
 
 </div>
 
