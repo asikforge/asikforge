@@ -23,6 +23,7 @@
 - 🏗️ I care about **System Design, Multi-tenant Architecture, Scalability and SaaS Product Development**.
 - 💬 Ask me about **Full-Stack (Next.js, NestJS, PostgreSQL, Docker, AWS) and AI Engineering**.
 - 🌐 Explore My Portfolio **[Md. Asik](https://my-protfolio-black-xi.vercel.app/)**
+- 💼 Connect with me on **[LinkedIn](https://www.linkedin.com/in/asikforge/)**
 - 🎯 Open to **internships, remote roles and freelance projects**
 - 📫 Feel free to reach me out **[Email](mailto:mdasikur5893@gmail.com)**
 
@@ -32,13 +33,23 @@
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> FOLLOW ME ON SOCIALS:</b>
 
 <div>
-  <p align="left">
-    <a href="https://www.linkedin.com/in/asikforge/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
-    <a href="https://github.com/asikforge" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" width="40" /></a>
-    <a href="https://www.youtube.com/@mdasikdev" target="_blank"><img src="https://skillicons.dev/icons?i=youtube" alt="YouTube" height="30" width="40" /></a>
-    <a href="mailto:mdasikur5893@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="30" width="40" /></a>
-    <a href="https://my-protfolio-black-xi.vercel.app/" target="_blank"><img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" height="30" width="40" /></a>
-  </p>
+ <p align="left">
+  <a href="https://my-protfolio-black-xi.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/asikforge/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/asikforge" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.youtube.com/@mdasikdev" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="mailto:mdasikur5893@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 </div>
 
 <br/>
@@ -58,16 +69,16 @@
 ### Database & ORM:
 [![Database & ORM](https://skillicons.dev/icons?i=postgres,redis,drizzle,mongodb,firebase)](https://github.com/asikforge)
 
-### AI Engineering:
-![LLM](https://img.shields.io/badge/LLM-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-F5A623?style=for-the-badge)
+### 🤖 AI Engineering & GenAI:
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-0A66C2?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-EA4335?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-2EA043?style=for-the-badge)
-![AI Guardrails](https://img.shields.io/badge/AI_Guardrails-000000?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-6E40C9?style=for-the-badge)
-![Vector Database](https://img.shields.io/badge/Vector_Database-0F766E?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-F59E0B?style=for-the-badge&logo=databricks&logoColor=white)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-0284C7?style=for-the-badge&logo=probot&logoColor=white)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-0F766E?style=for-the-badge&logo=qdrant&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-DC2626?style=for-the-badge&logo=anthropic&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Function_&_Tool_Calling-16A34A?style=for-the-badge&logo=json&logoColor=white)
+![AI Guardrails](https://img.shields.io/badge/AI_Guardrails-111827?style=for-the-badge&logo=shield&logoColor=white)
 
 ### Deployment & DevOps:
 [![Deployment & DevOps](https://skillicons.dev/icons?i=docker,nginx,aws,githubactions,linux,vercel)](https://github.com/asikforge)
@@ -78,8 +89,8 @@
 <br/>
 
 <!--- random quote --->
-##  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="30"><b> RANDOM DEV QUOTE:</b>
-<img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark"/>
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30"><b> DEV QUOTE:</b>
+<img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&author=Linus%20Torvalds"/>>
 
 ---
 
