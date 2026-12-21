@@ -1,6 +1,6 @@
 <!--- banner --->
 <p align="center">
-  <img src="./banner.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
+  <img src="./banner-1.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
 </p>
 
 <!--- about --->
@@ -18,10 +18,10 @@ I'm a Full Stack Developer who builds scalable, AI-first web products, from idea
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://my-protfolio-black-xi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/asikforge/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@mdasikdev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:mdasikur5893@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://my-protfolio-black-xi.vercel.app/"><img src="./portfolio.svg" width="190" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/asikforge/"><img src="./linkedin.svg" width="190" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@mdasikdev"><img src="./youtube.svg" width="190" alt="YouTube" /></a>
+  <a href="mailto:mdasikur5893@gmail.com"><img src="./email.svg" width="190" alt="Email" /></a>
 </p>
 
 <!--- technology --->
