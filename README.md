@@ -1,6 +1,6 @@
 <!--- banner --->
 <p align="center">
-  <img src="./banner-2.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
+  <img src="./banner4.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
 </p>
 
 <!--- about --->
