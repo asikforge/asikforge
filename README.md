@@ -1,6 +1,6 @@
 <!--- banner --->
 <p align="center">
-  <img src="./banner2.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
+  <img src="./banner4.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
 </p>
 
 <!--- about --->
@@ -41,7 +41,7 @@ I'm a Full Stack Developer who builds scalable, AI-first web products, from idea
 ## 🤖 AI Engineering
 
 <p align="center">
-  <img src="./ai-stack.svg" width="600" alt="LLMs, LangChain, RAG, Multi-Agent Systems, Vector Databases, Embeddings, Prompt Engineering, Tool Calling, AI Guardrails" />
+  <img src="./ai-stack-2.svg" width="600" alt="LLMs, LangChain, RAG, Multi-Agent Systems, Vector Databases, Embeddings, Prompt Engineering, Tool Calling, AI Guardrails" />
 </p>
 
 <!--- random quote --->
