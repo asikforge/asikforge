@@ -1,6 +1,6 @@
 <!--- banner --->
 <p align="center">
-  <img src="./banner4.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
+  <img src="./banner2.svg" alt="Md. Asik, Full Stack Developer and AI Engineer" width="100%">
 </p>
 
 <!--- about --->
@@ -48,7 +48,7 @@ I'm a Full Stack Developer who builds scalable, AI-first web products, from idea
 ## 💡 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&author=Linus%20Torvalds" alt="Talk is cheap. Show me the code. Linus Torvalds" />
+  <img src="./quote-by-asik.svg" width="900" alt="AI is the tool. Solving problems is the goal. Asik" />
 </p>
 
 ---
